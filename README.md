@@ -111,7 +111,7 @@ const TRESC = {
       tytul: `Haron:Stalowy diabeł`,
       swiat: `NecroCore, Złamana Waga`,
       stan:  ``,
-      opis:  `Tessera przegrała pojedynek z siostrą i uważa, że miłość powinna dawać fory.`,
+      opis:  `Moją największą bronią jest zrozumienie.`,
       tekst: `
 Siedział w barze, ordery za długość odbytej służby. Tylko to, nic więcej.
 — Czemu niby miałbym to zrobić?
@@ -145,20 +145,35 @@ Odszedł. Kamro delikatnie obracał palec, gdy Jedwabnik zaczął swoją pracę.
     },
     {
       link:  ``,
-      tytul: `Notatki badacza zgnilizny`,
-      swiat: `NecroCore`,
+      tytul: `Sak'Ran'Termi'Nok`,
+      swiat: `Primoira, Alchemicy`,
       stan:  ``,
-      opis:  `Zaraza miała trawić tylko mięso. Na skraju miasta ktoś znajduje ją w pustych rdzeniach, a ona prosi, by ją kochać.`,
+      opis:  `Jak zły jest diabeł po naszej stronie?`,
       tekst: `
-„Nie rozumiem tego. Ponoć zaraza trawiła tylko mięso. A jednak na skrajach miasta, w opuszczonych budynkach, znajduję pustaki z rdzeniami pełnymi zgnilizny. Słyszałem od nich tylko ciche »Chodź, pomogę ci«, »Proszę, czy za mało robię?« i »Daj mi cię kochać«.
+Pazuzu
+„Smutnym widzieć istotę tak złą i nie do pogardy. Czy gdyby stanął przed mym obliczem to w Lete bym wrzuciła za uratowanie życia? Czy skróciła każdą głowę po kolei? Zgrzytem to jest, czy zła intencją dobry czyn?”
+„Kryje się w kanałach, niczym szczur”
+„Ma trzy głowy, każda kusi inną mocą”
+„Król sztucznych żyć, czart o złotym języku”
+„Nie zabija, zaledwie pasożyt, który karmi się kapiącą krwią”
+„Powiedz mi więc: czy diabeł taki zły, jak go malują?”
+„Orzecz mi więc: czy to zło zawrzeć pakt, który taki łaskawy?”
+„Wyagituj mi więc: czy w kryzysie pomóc i zyskać to grzech?”
+„Gdy trzy głosy, a żaden nie kłamie, wyciągną rękę za trochę gorszy świat, który przeżyje?”
+Pazuzu, król szczurów, demotus wiedzy. Nie jest najstarszym ani najsilniejszym ze znanych mu podobnych. Ale zna go wielu: trzy głowy, które oddał w zamian za wiedzę. Nikt do końca nie wie, czy to trzy osoby, czy któraś jest prawdziwa, czy to może iluzja.
+Pojawia się w miastach król szczurów, mieszkający w kanałach. Zawsze szuka okazji do zdobycia siły lub tragedii, by jej zapobiec. Nie pragnie zagłady, wydaje mu się błaha.
+W miastach krążą pogłoski, że trzy głowy posłały swój miot: sztuczne życia o trzech rogach. To agenci króla, którzy jak puste marionetki wykonują każdą misję. Każde z nich imituje czarta, bo kto przed szczurem się uniży?
+„Wypalić! Wykurzyć! Głowy odciąć!”
+„Dzieci zjada! Starców zabija!”
+„Zarazy nosiciel! Sam żem widział!”
+A jednak w sekrecie zatrzymał wiele katastrof. Żerował zaś na kryminalistach czy biednych.
+„Jedni niechciani, drudzy niewidziani. Nikt nie płacze, gdy ich mniej.”
+Największym jego dokonaniem była udaremnienie zamachu na władcę Sylvaenoru. Gdy królowie na balu życia się nie bali, wybuchł krzyk.
+„Demon! Pomocy!”
+A ten tylko stał, rzucił głowę zabójcy i plan zamachu.
+„Ciesz się, że korona twa wiedzy niewarta. Każ straży broń upuścić. A w płacz dziecię twe obrócę.”
+I tak wrócił król szczurów. Bo tylko one doceniały skrawki ciał, które zostawiał.
 
-Słuchałem raz nagrań z objawień. To brzmiało jak głos Tessery, ale młodszy i powykręcany. Obsesyjny i pusty.
-
-Byli tam też... »kultyści«? Tak mogę ich tylko nazwać, nie wiem, czym byli. Spokojni. Rozmawiałem z nimi, choć brzmiało to jak majaczenie. Pytałem, kogo kochają. Nie umieli odpowiedzieć.”
-
-Synteza rozmów: „Pragnę dać jej dar. Ten, który dała, gdy połączyła absolutną miłość z absolutną mocą. Czy matka pozwoliłaby żyć dziecku w świecie, który go nie chce? Czemu dawać takim istnieć? Oddaj się jej miłości, prawdziwej i absolutnej.”
-
-Notatki znaleziono w spalonych fragmentach. Ciało scholastyka leżało obok pocisku pełnego zgnilizny. W zębach trzymał symbol Tessery.
 `,
     },
 
