@@ -19,10 +19,10 @@
    ╚══════════════════════════════════════════════════════════════╝ */
 const TRESC = {
 
-  nazwa:   `Komando`,
+  nazwa:   `Michał Głomski`,
   opis:    `Projektuję mechanikę i narrację gier. Autor dwóch systemów TTRPG: Koszt Boskiej Alchemii i NecroCore.`,
   omnie:   `Od 2 lat uczę się designu mechanik, narracji, psychologii gier oraz kultury.`,
-  kontakt: ``,   // e-mail albo link https://, widoczny na dole strony
+  kontakt: `+48 793 698 988`,   // e-mail albo link https://, widoczny na dole strony
 
 
   /* ───────────── 1. LINKI DO GOOGLE DOCS (na górze strony) ─────────────
@@ -35,25 +35,25 @@ const TRESC = {
       link:   `https://docs.google.com/document/d/1tvmMF8KMCBUsSNETnbh9d2MB30bjAq5M/edit`,
       tytul:  `Koszt Boskiej Alchemii: podręcznik`,
       podpis: `Taktyczny system TTRPG o alchemii, która zawsze coś zabiera. Klasy, walka, rzemiosło, modyfikacje duszy.`,
-      stan:   ``,
+      stan:   `0.8`,
     },
     {
       link:   `https://docs.google.com/document/d/1ANBSrAcI5YMY16cA4Ae-iTqGC9grZl1xL1yYmspt0BA/edit?tab=t.0`,
       tytul:  `Koszt Boskiej Alchemii: Księga Lore`,
       podpis: `Świat Primorii spisany głosem Historii, bogini konsekwencji. Bogowie, państwa, mity i archiwa rodziny królewskiej.`,
-      stan:   ``,
+      stan:   `0.6`,
     },
     {
       link:   `https://docs.google.com/document/d/1rO8T5EjxJLN37Z8u3lgZ_oK83vVkCxhgiouYfi7uUAo/edit?tab=t.0`,
       tytul:  `NecroCore`,
       podpis: `Sakralny dieselpunk o duszach w mechanicznych naczyniach. Świat rozdarty między wieloma rękami, przez każde trzymana.`,
-      stan:   ``,
+      stan:   `0.4`,
     },
     {
       link:   `https://docs.google.com/document/d/1NkTXmJOFVEs87JkaSLCpzC3f9BQQ5r43sUzU0xyoSgU/edit?tab=t.0`,
       tytul:  `Opowieści`,
       podpis: `Zbiór scen i krótkich historii ze światów Primorii i NecroCore.`,
-      stan:   ``,
+      stan:   `Ciagle rośnie`,
     },
   ],
 
