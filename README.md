@@ -53,7 +53,7 @@ const TRESC = {
       link:   `https://docs.google.com/document/d/1NkTXmJOFVEs87JkaSLCpzC3f9BQQ5r43sUzU0xyoSgU/edit?tab=t.0`,
       tytul:  `Opowieści`,
       podpis: `Zbiór scen i krótkich historii ze światów Primorii i NecroCore.`,
-      stan:   `Ciagle rośnie`,
+      stan:   `Dalej rośnie`,
     },
   ],
 
