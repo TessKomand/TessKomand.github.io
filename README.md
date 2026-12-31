@@ -108,46 +108,39 @@ const TRESC = {
   teksty: [
     {
       link:  ``,
-      tytul: `Warkocz`,
-      swiat: `Primoria, Archiwa rodziny królewskiej`,
+      tytul: `Haron:Stalowy diabeł`,
+      swiat: `NecroCore, Złamana Waga`,
       stan:  ``,
       opis:  `Tessera przegrała pojedynek z siostrą i uważa, że miłość powinna dawać fory.`,
       tekst: `
-Siedziały w pałacu w Augmaterii. Nefertari delikatnie czesała włosy Tessery. Siedemnastoletnia dziewczyna płakała w jej uda.
-
-— Czekaj, aż będziesz gotowa. Wypłacz się, a potem porozmawiamy.
-
-Tessera wytarła nos i oczy w szatę Nefertari. Ta nie zwracała na to uwagi. Podsunęła jedynie poduszkę pod jej kolana.
-
-— Już? Jeszcze trochę, czy chcesz poczekać?
-
-Mówiła delikatnie, układając jej warkocz — identyczny jak ten, który sama nosiła. Przyglądała się włosom, białym od eksperymentów z nigredo.
-
-— Aurora była wredna dla mnie, nie pozwalała mi wygrać. Ciągle dawała mi szablą po nadgarstku.
-
-Uśmiechnęła się delikatnie.
-
-— A gdyby pozwoliła ci wygrać, byłabyś zadowolona?
-
-Tessera odwróciła wzrok, znów wciskając twarz w swoją matkę.
-
-— Przynajmniej byłoby fair.
-
-— Na pewno? Gdyby któryś z żołnierzy miał cel bliżej niż ty, to byłoby fair?
-
-Podniosła oczy i sama lekko się podniosła. Poprawiła suknię. Teraz przytulała się do ręki matki, gdy ta delikatnie masowała jej policzek.
-
-— Raczej nie. Dalszy cel wymaga, by podnieść broń wyżej i przytrzymać oddech. Każdy się stresuje, gdy walczymy na celność.
-
-— Więc teraz — czy Aurora powinna dać ci wygrać?
-
-Ta znów ukryła twarz w jej nogach.
-
-— Gdyby mnie kochała, to by dała.
-
-Tym razem jednak zachichotała, uderzając nogami. Nefertari dalej drapała ją po włosach.
-
-— To idź do niej. Pójdę z wami. Obie was jeszcze czegoś nauczę.
+Siedział w barze, ordery za długość odbytej służby. Tylko to, nic więcej.
+— Czemu niby miałbym to zrobić?
+— Bo masz wybór, możesz czekać w szeregu. Trubadurom dobrze się płaci. Ale czy sądzisz, że kapitan da ci miejsce obok siebie?
+— Nie wiem, mam tam wielu przyjaciół. I kapitan chyba mnie docenia. Dostaję ordery co jakiś czas.
+Haron pstryknął, pustak nalał mu kolejkę. Jedwabnik za nim przygotował narzędzia i fiolki.
+— Przyjaciół, ordery. Nie, masz przyjaciół, dopóki nie będzie dojścia do rury, która karmi kapitana. Myślisz, że ordery, które dostajesz, są od niego?
+Trubadur wyciągnął rękę, pijąc.
+— Wszędzie jest rywalizacja, czemu niby nie ma być u ciebie?
+— Bo nie jesteś trubadurem. Jesteś Kamro, pamiętam naszą rozmowę. Nie byłeś pewien, szybko dobyłeś broni.
+Zaśmiał się lekko, wziął kolejną szklankę.
+— Cóż, jestem strzelcem oddziału.
+— I to jakim, ponoć wygrałeś kiedyś zawody. Zawsze z tyłu, patrząc innym na plecy. Chroni pan każdego, a pana?
+Spojrzał na niego, celownik w masce przyjrzał się masce z monetami zamiast oczu.
+— Skąd to wiesz?
+Nim się podniósł, ręce Jedwabnika weszły powoli pod plecy i zaczęły masować. Chciał protestować.
+— Bo byłem ciekaw, doceniam nie tylko wynik i potencjał. Nie patrzę na to, ilu postrzeliłeś, ale na twoją dyscyplinę, gdy wyciągnięcie broni powoduje deeskalację.
+Oparł znowu ręce.
+— W sumie liczyli celne strzały. Ale nawet nie mam kiedy. Marna biurokracja.
+— Marna, zaiste. Pamiętam, jak nie dostawałem urlopu przez wypadki na początku.
+— No tak jest, nic się chyba nie zmieniło.
+Haron położył rękę na jego barku.
+— Panie Kamro.
+Wyciągnął srebrny kciuk, Kamro spojrzał na niego. Niepewnie.
+— Nie wiem.
+— Tyle akasu, jeszcze nic. Będziesz czekał na mój znak, będziesz dalej u siebie. Nie musisz go zakładać. Jak będziesz gotowy… Na mój znak wykonasz moje polecenie.
+— Ale…
+— Ale odrzucą cię za błąd, nie patrząc na służbę. Złamana Waga przechyla się zawsze dla swoich.
+Odszedł. Kamro delikatnie obracał palec, gdy Jedwabnik zaczął swoją pracę.
 `,
     },
     {
