@@ -19,7 +19,7 @@
    ╚══════════════════════════════════════════════════════════════╝ */
 const TRESC = {
 
-  nazwa:   `Michał Głomski`,
+  nazwa:   `Michał G.`,
   opis:    `Projektuję mechanikę i narrację gier. Autor dwóch systemów TTRPG: Koszt Boskiej Alchemii i NecroCore.`,
   omnie:   `Od 2 lat uczę się designu mechanik, narracji, psychologii gier oraz kultury.`,
   kontakt: `+48 793 698 988`,   // e-mail albo link https://, widoczny na dole strony
