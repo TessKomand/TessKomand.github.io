@@ -1,4 +1,4 @@
-
+<!DOCTYPE html>
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -228,12 +228,15 @@ a.dok:hover h3{text-decoration:underline;text-decoration-thickness:1px}
 .wyj .mala{margin-top:6px}
 dl{margin:0}dt{font-weight:700;font-size:16px;color:var(--zloto)}dd{margin:0 0 18px;max-width:64ch}
 .wyj dl:last-child>dd:last-child{margin-bottom:0}
-.ceny{width:100%;border-collapse:collapse;margin:0 0 20px;font-size:17px;line-height:1.35}
-.ceny th,.ceny td{padding:9px 0;text-align:left;vertical-align:baseline;border-top:1px solid var(--linia)}
-.ceny tr:last-child>*{border-bottom:1px solid var(--linia)}
-.ceny th{font-weight:700;width:32%;padding-right:16px}.ceny td{color:var(--szary)}
+/* #projekt na początku i jawne tła: style platformy, na której stoi strona, nie przemalują tabeli */
+#projekt .ceny{display:table;width:100%;border-collapse:collapse;margin:0 0 20px;font-size:17px;line-height:1.35;background:transparent}
+#projekt .ceny tr,#projekt .ceny tr:nth-child(2n){background:transparent;border:0}
+#projekt .ceny th,#projekt .ceny td{padding:9px 0;text-align:left;vertical-align:baseline;border:0;border-top:1px solid var(--linia);background:transparent}
+#projekt .ceny tr:last-child>*{border-bottom:1px solid var(--linia)}
+#projekt .ceny th{font-weight:700;width:32%;padding-right:16px;color:var(--jasny)}
+#projekt .ceny td{color:var(--szary)}
 @media(max-width:860px){.wyj{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.ceny th{width:42%}}
+@media(max-width:480px){#projekt .ceny th{width:42%}}
 
 /* Teksty narracyjne */
 #teksty{border-top:1px solid var(--linia)}
